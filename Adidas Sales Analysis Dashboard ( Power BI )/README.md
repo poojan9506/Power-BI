@@ -99,7 +99,7 @@ Adidas Sales Analysis Dashboard ( Power BI )/
 ## 🔗 LinkedIn Post
 
 Watch the project walkthrough video and the full post here:
-👉 **[View LinkedIn Post](PASTE_YOUR_LINKEDIN_POST_LINK_HERE)**
+👉 **[View LinkedIn Post](https://www.linkedin.com/posts/poojan-desai_dataanalytics-powerbi-datavisualization-ugcPost-7533417147272753154-bSqw/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFSbyIABbxC_4ZbrFMOTzNyWmDqcQZiUXvc)**
 
 ---
 
